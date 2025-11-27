@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compromisos - Derechos Sexuales en el Ciberespacio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(45deg, #8a2be2, #4b0082);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .nav-buttons {
+            padding: 20px 40px;
+            background: #f8f9fa;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            background: #8a2be2;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background: #4b0082;
+            transform: translateY(-2px);
+        }
+
+        .compromisos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            padding: 40px;
+        }
+
+        .compromiso {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #8a2be2;
+            transition: transform 0.3s ease;
+        }
+
+        .compromiso:hover {
+            transform: translateY(-5px);
+        }
+
+        .compromiso h3 {
+            color: #8a2be2;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .compromisos-grid {
+                grid-template-columns: 1fr;
+                padding: 20px;
+            }
+            
+            .nav-buttons {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Compromisos para un Ciberespacio Seguro</h1>
+            <p class="subtitle">Estos compromisos son esenciales para proteger nuestros derechos sexuales en entornos digitales</p>
+        </header>
+
+        <div class="nav-buttons">
+            <a href="index.html" class="btn">🏠 Inicio</a>
+            <div>
+                <a href="problematicas.html" class="btn">Problemáticas</a>
+                <a href="multimedia.html" class="btn">Multimedia</a>
+            </div>
+        </div>
+
+        <div class="compromisos-grid">
+            <div class="compromiso">
+                <h3>🔒 Consentimiento Digital</h3>
+                <p>Respetar el consentimiento en todas las interacciones digitales, incluyendo el compartir imágenes, información personal y contactos. El "no" digital tiene el mismo valor que el presencial.</p>
+            </div>
+
+            <div class="compromiso">
+                <h3>🛡️ Privacidad y Confidencialidad</h3>
+                <p>Proteger la información sensible sobre salud sexual, orientación sexual e identidad de género. No compartir datos personales sin autorización explícita.</p>
+            </div>
+
+            <div class="compromiso">
+                <h3>📵 Cero Tolerancia al Acoso</h3>
+                <p>Rechazar y denunciar cualquier forma de acoso sexual digital, sextorsión, cyberbullying y comportamientos predatorios en línea.</p>
+            </div>
+
+            <div class="compromiso">
+                <h3>🌈 Inclusión y No Discriminación</h3>
+                <p>Garantizar espacios digitales libres de discriminación por orientación sexual, identidad de género, expresión de género o características sexuales.</p>
+            </div>
+
+            <div class="compromiso">
+                <h3>💻 Educación Digital Sexual</h3>
+                <p>Promover recursos educativos sobre salud sexual, consentimiento y derechos en entornos digitales accesibles para todas las edades.</p>
+            </div>
+
+            <div class="compromiso">
+                <h3>⚖️ Marco Legal y Denuncias</h3>
+                <p>Conocer y exigir la aplicación de leyes que protegen los derechos sexuales en entornos digitales, facilitando mecanismos de denuncia accesibles.</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2025 Derechos Sexuales en el Ciberespacio - Compromisos Digitales</p>
+        </footer>
+    </div>
+</body>
+</html>

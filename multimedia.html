@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia - Derechos Sexuales en el Ciberespacio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(45deg, #4b0082, #2c003e);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .nav-buttons {
+            padding: 20px 40px;
+            background: #f8f9fa;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            background: #8a2be2;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background: #4b0082;
+            transform: translateY(-2px);
+        }
+
+        .multimedia-section {
+            background: #4b0082;
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .multimedia-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .media-item {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .media-item h4 {
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+
+        video, audio, img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .audio-container {
+            background: #2c3e50;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .audio-player {
+            width: 100%;
+            height: 50px;
+            margin: 10px 0;
+        }
+
+        .image-container {
+            width: 100%;
+            overflow: hidden;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            background: white;
+            padding: 10px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .multimedia-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-buttons {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Contenido Multimedia Educativo</h1>
+            <p class="subtitle">Recursos audiovisuales para comprender mejor los derechos sexuales en el ciberespacio</p>
+        </header>
+
+        <div class="nav-buttons">
+            <a href="index.html" class="btn">🏠 Inicio</a>
+            <div>
+                <a href="compromisos.html" class="btn">Compromisos</a>
+                <a href="problematicas.html" class="btn">Problemáticas</a>
+            </div>
+        </div>
+
+        <section class="multimedia-section">
+            <div class="multimedia-container">
+                <div class="media-item">
+                    <h4>🎥 Video Educativo</h4>
+                    <p style="margin-bottom: 15px; font-size: 0.9rem; opacity: 0.9;">"Derechos sexuales y reproductivos en entornos digitales"</p>
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/0IGgx8_R5MI" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="media-item">
+                    <h4>🎵 Audio Informativo</h4>
+                    <p style="margin-bottom: 15px; font-size: 0.9rem; opacity: 0.9;">"Importancia del consentimiento digital"</p>
+                    <div class="audio-container">
+                        <audio controls class="audio-player">
+                            <source src="#" type="audio/mpeg">
+                            <source src="#" type="audio/wav">
+                            Tu navegador no soporta el elemento audio.
+                        </audio>
+                        <p style="margin-top: 10px; font-size: 0.8rem; opacity: 0.7;">
+                            Audio educativo sobre derechos sexuales en internet
+                        </p>
+                    </div>
+                </div>
+
+                <div class="media-item">
+                    <h4>📊 Imagen Informativa</h4>
+                    <div class="image-container">
+                        <img src="https://sexperto.co/resources/contentFiles/news_8434_586489.png" 
+                             alt="Derechos sexuales - Infografía educativa" 
+                             loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2025 Derechos Sexuales en el Ciberespacio - Contenido Multimedia</p>
+        </footer>
+    </div>
+</body>
+</html>

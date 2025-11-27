@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problemáticas - Derechos Sexuales en el Ciberespacio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .nav-buttons {
+            padding: 20px 40px;
+            background: #f8f9fa;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            background: #8a2be2;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background: #4b0082;
+            transform: translateY(-2px);
+        }
+
+        .problematica-section {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+            color: white;
+            padding: 60px 40px;
+        }
+
+        .problematica-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .problematica-item {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease;
+        }
+
+        .problematica-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .problematica-item h3 {
+            color: #ffd700;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .problematica-item ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .problematica-item li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .problematica-item li:before {
+            content: "•";
+            color: #ffd700;
+            position: absolute;
+            left: 0;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .problematica-grid {
+                grid-template-columns: 1fr;
+                padding: 20px;
+            }
+            
+            .nav-buttons {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Problemáticas Actuales en el Ciberespacio</h1>
+            <p class="subtitle">Conocer estas problemáticas es el primer paso para prevenirlas y combatirlas</p>
+        </header>
+
+        <div class="nav-buttons">
+            <a href="index.html" class="btn">🏠 Inicio</a>
+            <div>
+                <a href="compromisos.html" class="btn">Compromisos</a>
+                <a href="multimedia.html" class="btn">Multimedia</a>
+            </div>
+        </div>
+
+        <section class="problematica-section">
+            <div class="problematica-grid">
+                <div class="problematica-item">
+                    <h3>🚫 Desigualdad de Género</h3>
+                    <p>La desigualdad de género se manifiesta también en el entorno digital a través de:</p>
+                    <ul>
+                        <li>Brecha digital de género en el acceso y uso de tecnologías</li>
+                        <li>Sesgos algorítmicos que perpetúan estereotipos</li>
+                        <li>Menor representación femenina en espacios tecnológicos</li>
+                        <li>Violencia digital diferenciada por género</li>
+                        <li>Desigual acceso a información sobre salud sexual</li>
+                    </ul>
+                </div>
+
+                <div class="problematica-item">
+                    <h3>⚠️ Violencia y Acoso</h3>
+                    <p>El acoso en línea adopta múltiples formas que afectan los derechos sexuales:</p>
+                    <ul>
+                        <li>Acoso sexual mediante mensajes no deseados</li>
+                        <li>Presión para compartir contenido íntimo</li>
+                        <li>Sextorsión (chantaje con material íntimo)</li>
+                        <li>Hostigamiento por orientación sexual o identidad de género</li>
+                        <li>Difusión no consentida de imágenes íntimas</li>
+                    </ul>
+                </div>
+
+                <div class="problematica-item">
+                    <h3>💻 Ciberacoso</h3>
+                    <p>El ciberacoso específicamente dirigido a aspectos sexuales incluye:</p>
+                    <ul>
+                        <li>Envío masivo de contenido sexual explícito no solicitado</li>
+                        <li>Acecho digital (stalking) con connotación sexual</li>
+                        <li>Creación de perfiles falsos para acoso sexual</li>
+                        <li>Comentarios sexualizados no deseados en redes sociales</li>
+                        <li>Suplantación de identidad con fines sexuales</li>
+                    </ul>
+                </div>
+
+                <div class="problematica-item">
+                    <h3>🤰 Embarazo No Deseado</h3>
+                    <p>En el contexto digital, el embarazo no deseado se relaciona con:</p>
+                    <ul>
+                        <li>Desinformación sobre métodos anticonceptivos en internet</li>
+                        <li>Presión en relaciones digitales para no usar protección</li>
+                        <li>Falta de acceso a servicios de salud reproductiva en línea</li>
+                        <li>Estigmatización en foros y redes sociales</li>
+                        <li>Dificultad para acceder a información veraz sobre opciones</li>
+                    </ul>
+                </div>
+
+                <div class="problematica-item">
+                    <h3>🩺 Prevención de Enfermedades</h3>
+                    <p>La prevención de enfermedades de transmisión sexual en entornos digitales enfrenta:</p>
+                    <ul>
+                        <li>Desinformación sobre ITS en plataformas digitales</li>
+                        <li>Falta de educación sexual integral en contenidos en línea</li>
+                        <li>Dificultad para acceder a pruebas confidenciales</li>
+                        <li>Estigma que limita la búsqueda de información</li>
+                        <li>Barreras para localizar servicios de salud cercanos</li>
+                    </ul>
+                </div>
+
+                <div class="problematica-item">
+                    <h3>🛡️ Soluciones y Prevención</h3>
+                    <p>Estrategias para abordar estas problemáticas:</p>
+                    <ul>
+                        <li>Educación digital con perspectiva de género</li>
+                        <li>Plataformas seguras para denunciar acoso</li>
+                        <li>Recursos confiables sobre salud sexual en línea</li>
+                        <li>Herramientas de privacidad y bloqueo mejoradas</li>
+                        <li>Alianzas entre plataformas digitales y servicios de salud</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2025 Derechos Sexuales en el Ciberespacio - Problemáticas Digitales</p>
+        </footer>
+    </div>
+</body>
+</html>
